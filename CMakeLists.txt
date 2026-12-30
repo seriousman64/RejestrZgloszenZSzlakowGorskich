@@ -3,4 +3,9 @@ project(RejestrZgloszenSzlakowGorskich C)
 
 set(CMAKE_C_STANDARD 23)
 
-add_executable(RejestrZgloszenSzlakowGorskich main.c)
+add_executable(RejestrZgloszenSzlakowGorskich main.c
+        int_input.h
+        int_input.c
+        menu.h
+        menu.c
+)
