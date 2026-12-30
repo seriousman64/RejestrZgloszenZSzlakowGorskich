@@ -1,0 +1,9 @@
+//
+// Created by Szymon on 30/12/2026.
+//
+
+#ifndef REJESTRZGLOSZENSZLAKOWGORSKICH_INT_INPUT_H
+#define REJESTRZGLOSZENSZLAKOWGORSKICH_INT_INPUT_H
+void clear_buffer();
+int read_number();
+#endif //REJESTRZGLOSZENSZLAKOWGORSKICH_INT_INPUT_H
